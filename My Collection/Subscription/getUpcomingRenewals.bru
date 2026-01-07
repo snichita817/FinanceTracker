@@ -1,0 +1,28 @@
+meta {
+  name: getUpcomingRenewals
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseURL}}/api/subscriptions/user/1/upcoming-renewals
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "name": "Netflix",
+      "price": 15.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-02-01"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

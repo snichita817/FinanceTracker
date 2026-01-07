@@ -1,0 +1,30 @@
+meta {
+  name: Update Subscription
+  type: http
+  seq: 24
+}
+
+put {
+  url: {{baseURL}}/api/subscriptions/1?categoryId=1&paymentMethodId=1
+  body: json
+  auth: inherit
+}
+
+params:query {
+  categoryId: 1
+  paymentMethodId: 1
+}
+
+body:json {
+  {
+      "name": "Netflix Standard",
+      "price": 12.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-01-11"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

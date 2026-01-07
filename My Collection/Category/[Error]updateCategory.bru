@@ -1,0 +1,22 @@
+meta {
+  name: [Error]updateCategory
+  type: http
+  seq: 6
+}
+
+put {
+  url: {{baseURL}}/api/categories/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Health",
+      "description": "Blablabla"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

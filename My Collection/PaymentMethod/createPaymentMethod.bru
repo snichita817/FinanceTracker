@@ -1,0 +1,22 @@
+meta {
+  name: createPaymentMethod
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseURL}}/api/payment-methods/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "type": "DEBIT_CARD",
+      "details": "Visa ending in 1234"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

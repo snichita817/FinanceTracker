@@ -1,0 +1,23 @@
+meta {
+  name: Add Bank Transfer
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{baseURL}}/api/payment-methods/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "type": "BANK_TRANSFER",
+      "details": "ING Bank - RO49AAAA1B31007593840000"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

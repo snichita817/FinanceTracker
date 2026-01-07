@@ -1,0 +1,32 @@
+meta {
+  name: updateSubscription
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{baseURL}}/api/subscriptions/1?categoryId=1
+  body: json
+  auth: inherit
+}
+
+params:query {
+  categoryId: 1
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "name": "Spotify",
+      "price": 6.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-01-10"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

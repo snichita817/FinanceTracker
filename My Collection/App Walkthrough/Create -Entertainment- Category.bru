@@ -1,0 +1,23 @@
+meta {
+  name: Create "Entertainment" Category
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseURL}}/api/categories/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Entertaiment",
+      "description": "Fun stuff, what we all love"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

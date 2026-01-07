@@ -1,0 +1,15 @@
+meta {
+  name: getPaymentMethodsByUserIdAndType
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseURL}}/api/payment-methods/user/1/type/DEBIT_CARD
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

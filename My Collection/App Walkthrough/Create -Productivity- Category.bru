@@ -1,0 +1,23 @@
+meta {
+  name: Create "Productivity" Category
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseURL}}/api/categories/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Productivity",
+      "description": "Work and productivity tools"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

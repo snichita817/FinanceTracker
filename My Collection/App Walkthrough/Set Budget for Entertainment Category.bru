@@ -1,0 +1,23 @@
+meta {
+  name: Set Budget for Entertainment Category
+  type: http
+  seq: 20
+}
+
+post {
+  url: {{baseURL}}/api/budgets/category/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "maxLimit": 50.00,
+      "currentSpending": 0.00
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

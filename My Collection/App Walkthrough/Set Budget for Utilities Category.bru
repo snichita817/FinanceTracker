@@ -1,0 +1,23 @@
+meta {
+  name: Set Budget for Utilities Category
+  type: http
+  seq: 21
+}
+
+post {
+  url: {{baseURL}}/api/budgets/category/2
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "maxLimit": 20.00,
+      "currentSpending": 0.00
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

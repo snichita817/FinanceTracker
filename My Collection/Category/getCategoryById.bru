@@ -1,0 +1,15 @@
+meta {
+  name: getCategoryById
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseURL}}/api/categories/2
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

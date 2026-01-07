@@ -1,0 +1,22 @@
+meta {
+  name: updateCategory
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{baseURL}}/api/categories/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Entertainment & Fun",
+      "description": "More fun"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

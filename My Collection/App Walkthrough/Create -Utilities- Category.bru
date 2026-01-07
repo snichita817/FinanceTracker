@@ -1,0 +1,23 @@
+meta {
+  name: Create "Utilities" Category
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseURL}}/api/categories/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Utilities",
+      "description": "Essential services like cloud storage"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Create Spotify Subscription (Monthly)
+  type: http
+  seq: 15
+}
+
+post {
+  url: {{baseURL}}/api/subscriptions/user/1?categoryId=1&paymentMethodId=2
+  body: json
+  auth: inherit
+}
+
+params:query {
+  categoryId: 1
+  paymentMethodId: 2
+}
+
+body:json {
+  {
+      "name": "Spotify Family",
+      "price": 14.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-01-13"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

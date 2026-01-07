@@ -1,0 +1,15 @@
+meta {
+  name: Get Complete Financial Dashboard
+  type: http
+  seq: 29
+}
+
+get {
+  url: {{baseURL}}/api/finance/dashboard/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

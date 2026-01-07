@@ -1,0 +1,23 @@
+meta {
+  name: Add Credit Card
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseURL}}/api/payment-methods/user/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "type": "CREDIT_CARD",
+      "details": "Visa ending in 1111"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

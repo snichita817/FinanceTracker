@@ -1,0 +1,15 @@
+meta {
+  name: Get Upcoming Renewals
+  type: http
+  seq: 19
+}
+
+get {
+  url: {{baseURL}}/api/subscriptions/user/1/upcoming-renewals
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

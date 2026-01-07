@@ -1,0 +1,15 @@
+meta {
+  name: Get Spending Summary
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseURL}}/api/finance/spending-summary/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

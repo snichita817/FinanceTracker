@@ -1,0 +1,22 @@
+meta {
+  name: getPaymentMethodById
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseURL}}/api/payment-methods/1
+  body: text
+  auth: inherit
+}
+
+body:text {
+  {
+      "type": "DEBIT_CARD",
+      "details": "Visa ending in 1234"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

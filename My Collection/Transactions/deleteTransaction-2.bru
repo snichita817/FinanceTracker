@@ -1,0 +1,15 @@
+meta {
+  name: deleteTransaction/2
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseURL}}/api/transactions/2
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Get Transaction History for Subscription
+  type: http
+  seq: 28
+}
+
+get {
+  url: {{baseURL}}/api/transactions/subscription/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,21 @@
+meta {
+  name: updateBudget
+  type: http
+  seq: 6
+}
+
+put {
+  url: {{baseURL}}/api/budgets/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "maxLimit": 500.00
+  }
+}
+
+settings {
+  encodeUrl: true
+}

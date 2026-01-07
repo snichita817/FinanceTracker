@@ -1,0 +1,19 @@
+meta {
+  name: createTransactionInPast
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseURL}}/api/transactions/subscription/1?transactionDate=2025-12-06T10:13:35.559879
+  body: none
+  auth: inherit
+}
+
+params:query {
+  transactionDate: 2025-12-06T10:13:35.559879
+}
+
+settings {
+  encodeUrl: true
+}

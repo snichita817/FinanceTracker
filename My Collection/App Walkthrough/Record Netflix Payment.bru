@@ -1,0 +1,16 @@
+meta {
+  name: Record Netflix Payment
+  type: http
+  seq: 26
+}
+
+post {
+  url: {{baseURL}}/api/transactions/subscription/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

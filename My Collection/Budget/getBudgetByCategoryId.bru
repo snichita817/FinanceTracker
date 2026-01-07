@@ -1,0 +1,15 @@
+meta {
+  name: getBudgetByCategoryId
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseURL}}/api/budgets/category/2
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

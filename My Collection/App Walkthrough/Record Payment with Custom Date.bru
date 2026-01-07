@@ -1,0 +1,19 @@
+meta {
+  name: Record Payment with Custom Date
+  type: http
+  seq: 27
+}
+
+post {
+  url: {{baseURL}}/api/transactions/subscription/2?transactionDate=2025-12-15T10:30:00
+  body: none
+  auth: inherit
+}
+
+params:query {
+  transactionDate: 2025-12-15T10:30:00
+}
+
+settings {
+  encodeUrl: true
+}

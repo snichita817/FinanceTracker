@@ -1,0 +1,30 @@
+meta {
+  name: Create Netflix Subscription (Monthly)
+  type: http
+  seq: 14
+}
+
+post {
+  url: {{baseURL}}/api/subscriptions/user/1?categoryId=2&paymentMethodId=1
+  body: json
+  auth: inherit
+}
+
+params:query {
+  categoryId: 2
+  paymentMethodId: 1
+}
+
+body:json {
+  {
+      "name": "Netflix Premium",
+      "price": 15.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-01-12"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

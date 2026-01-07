@@ -1,0 +1,16 @@
+meta {
+  name: Get Payment Methods by Type
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{baseURL}}/api/payment-methods/user/1/type/CREDIT_CARD
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

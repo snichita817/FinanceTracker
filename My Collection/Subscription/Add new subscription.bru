@@ -1,0 +1,33 @@
+meta {
+  name: Add new subscription
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseURL}}/api/subscriptions/user/1?categoryId=2&paymentMethodId=1
+  body: json
+  auth: inherit
+}
+
+params:query {
+  categoryId: 2
+  paymentMethodId: 1
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+      "name": "Netflix",
+      "price": 15.99,
+      "billingFrequency": "MONTHLY",
+      "renewalDate": "2026-02-01"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
